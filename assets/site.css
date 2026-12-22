@@ -136,3 +136,15 @@ footer .flogo{height:34px;width:auto;margin-bottom:12px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 footer .flogo{height:34px}
 .g4 .price.best{grid-column:1/-1}
+/* ad band (pub vendue directement) */
+.adband{padding:40px 0;background:#fff}
+.ad{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center}
+.ad-box{position:relative;aspect-ratio:970/250;border:2px dashed var(--accent);border-radius:var(--r);background:var(--tint);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px}
+.ad-label{position:absolute;top:10px;left:12px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.ad-box strong{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--accent-ink);letter-spacing:.03em}
+.ad-fmt{font-size:.85rem;color:var(--muted);margin-top:4px}
+.ad-side p{margin:0 0 10px;color:var(--ink)}
+.ad-side ul{margin:0 0 16px;padding-left:20px;color:var(--muted);font-size:.95rem}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{filter:brightness(1.1)}
+@media (max-width:860px){.ad{grid-template-columns:1fr}.ad-box{aspect-ratio:auto;min-height:150px}}
