@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://batiqc.ca/sitemap.xml
