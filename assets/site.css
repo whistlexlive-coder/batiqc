@@ -148,3 +148,27 @@ footer .flogo{height:34px}
 .btn-brand{background:var(--brand);color:#fff}
 .btn-brand:hover{filter:brightness(1.1)}
 @media (max-width:860px){.ad{grid-template-columns:1fr}.ad-box{aspect-ratio:auto;min-height:150px}}
+.g3 .price.best{grid-column:1/-1}
+/* cahiers PDF */
+.cah{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+@media (max-width:860px){.cah{grid-template-columns:1fr}}
+.cah-img{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:0 18px 40px rgba(15,27,45,.18);border:1px solid var(--line);max-width:420px}
+.cah-list{list-style:none;margin:0 0 8px;padding:0;border-top:1px solid var(--line)}
+.cah-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.cah-parts{display:flex;gap:6px;flex-shrink:0}
+.cah-parts b{font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(4,53,157,.08);color:var(--brand,#04359D);white-space:nowrap}
+.cah-soon{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.cah-prices{margin:22px 0 18px}
+.cah-feats{margin:0 0 20px;padding-left:20px;color:var(--muted);font-size:.95rem}
+.cah-cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cah-cta span{font-size:.85rem;color:var(--muted)}
+.cah-prices{gap:14px}
+.cah-prices .card{padding:20px 18px}
+.cah-prices h3{font-size:1rem}
+.cah-prices .amt{font-size:1.9rem;white-space:nowrap}
+.cah-prices p{font-size:.9rem;line-height:1.45}
+/* bouton Cahiers d’exercices */
+.nav-btn{flex-shrink:0;font-weight:700;font-size:.9rem;text-decoration:none;color:#fff;background:var(--brand);border-radius:99px;padding:8px 16px;white-space:nowrap}
+.nav-btn:hover{filter:brightness(1.12)}
+@media (max-width:860px){.top .nav-btn{margin-left:auto}.top .nav-btn+.lang{margin-left:0}}
+@media (max-width:420px){.top .wrap{gap:10px}.nav-btn{font-size:.8rem;padding:7px 12px}}
